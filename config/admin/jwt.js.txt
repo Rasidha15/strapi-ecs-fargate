@@ -1,0 +1,8 @@
+module.exports = ({ env }) => ({
+  auth: {
+    secret: env(
+      'ADMIN_JWT_SECRET',
+      '9b7d16a15d589282bec3c49455ef5f51d825772b1c46c0b6abe6b24ff5587b0b'
+    ),
+  },
+});
